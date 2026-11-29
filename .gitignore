@@ -1,0 +1,33 @@
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# editors
+.vscode/
+.idea/
+
+# weights, data and results are never committed
+*.pth
+*.pt
+*.ts
+*.ckpt
+*.safetensors
+*.npz
+!tests/**/*.npz
+*.pkl
+*.parquet
+*.sqsh
+*.mp4
+/runs/
+/outputs/
+/data/
+/checkpoints/
+
+# local
+*.log
+.env

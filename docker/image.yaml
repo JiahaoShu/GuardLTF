@@ -1,0 +1,6 @@
+# GuardLTF parameters of the container: the defaults of configs/guardltf.yaml with the weight paths inside the image.
+decoder_gate:
+  weights: "/opt/checkpoint/guardltf/road_boundary_decoder.pth"
+detector:
+  model: "/opt/checkpoint/guardltf/near_field_detector.ts"
+  meta: "/opt/checkpoint/guardltf/near_field_detector.meta.json"

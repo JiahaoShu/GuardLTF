@@ -1,0 +1,15 @@
+GuardLTF
+Copyright 2026 The GuardLTF Authors
+
+This repository builds on the following projects. It does not contain copies of their source code; they are
+installed as dependencies at the versions named in docs/install.md.
+
+- py123d-garage (https://github.com/kesai-labs/py123d_garage), Copyright (c) 2026 KE:SAI, Apache License 2.0.
+  GuardLTF uses its Latent TransFuser implementation and extends its AlpaSim driver service (release v0.2.2).
+  The public Latent TransFuser checkpoint that GuardLTF starts from is distributed by the same project under
+  CC BY-NC-SA 4.0.
+- AlpaSim (https://github.com/NVlabs/alpasim), Copyright (c) 2026 NVIDIA Corporation, Apache License 2.0.
+  Simulator, controller and scorer of the AlpaSim E2E Closed Loop Challenge 2026 (branch e2e_challenge).
+- SegFormer (https://github.com/NVlabs/SegFormer), NVIDIA Source Code License (non-commercial). The near-field
+  detector is initialised from the public checkpoint nvidia/segformer-b0-finetuned-cityscapes-1024-1024.
+- nuPlan (https://www.nuscenes.org/nuplan), CC BY-NC-SA 4.0 and the nuPlan Terms of Use. Training data and scenes.

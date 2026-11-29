@@ -1,0 +1,42 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [ "setuptools>=68", "wheel" ]
+
+[project]
+name = "guardltf"
+version = "1.0.0"
+description = "GuardLTF: a road-boundary-aware decoder and a risk-aware decision layer for the Latent TransFuser planner"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [ { name = "The GuardLTF Authors" } ]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+  "numpy>=2.1,<2.3",
+  "pyyaml>=6.0.2",
+]
+# The driver runs inside the environment of py123d-garage v0.2.2 (see docs/install.md); torch comes from there.
+optional-dependencies.train = [
+  "pillow>=10.4",
+  "torch>=2.8,<2.9",
+  "transformers>=4.44",
+]
+optional-dependencies.dev = [
+  "pytest>=8",
+  "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+include = [ "guardltf*" ]
+
+[tool.setuptools.package-data]
+guardltf = [ "**/*.yaml" ]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [ "E", "F", "I", "UP", "B" ]
+
+[tool.pytest.ini_options]
+testpaths = [ "tests" ]

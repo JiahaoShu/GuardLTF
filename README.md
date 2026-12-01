@@ -6,6 +6,7 @@ Guarded Latent TransFuser with a Risk-Aware Decision Layer<br>
 </p>
 
 <p align="center">
+<a href="https://arxiv.org/abs/2611.40275">Technical report (arXiv)</a> |
 <a href="docs/install.md">Install</a> |
 <a href="docs/method.md">Method and code map</a> |
 <a href="docs/evaluation.md">Evaluation</a> |
@@ -123,11 +124,14 @@ The challenge container is built as described in [`docs/install.md`](docs/instal
 
 ```bibtex
 @misc{shu2026guardltf,
-  title  = {Guarded Latent TransFuser with a Risk-Aware Decision Layer:
-            AlpaSim E2E Closed Loop Challenge Technical Report (nuPlan Track)},
-  author = {Shu, Jiahao and Hong, Zhiqing and Guo, Baoshen},
-  year   = {2026},
-  note   = {Technical report, AlpaSim E2E Closed Loop Challenge 2026}
+  title         = {Guarded Latent TransFuser with a Risk-Aware Decision Layer:
+                   AlpaSim E2E Closed Loop Challenge Technical Report},
+  author        = {Shu, Jiahao and Hong, Zhiqing and Guo, Baoshen},
+  year          = {2026},
+  eprint        = {2611.40275},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.40275}
 }
 ```
 
